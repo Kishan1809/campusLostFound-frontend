@@ -1,5 +1,5 @@
 console.log("HOME JS LOADED");
-const BASE_URL = "https://campuslostfound-backend-hnq3.onrender.com";
+const BASE_URL = "https://campuslostfound-backend-hnq3.onrender.com/api";
 const UPLOADS_BASE_URL = "https://campuslostfound-backend-hnq3.onrender.com";
 const PLACEHOLDER_IMAGE_URL = "images/no-image.png";
 
