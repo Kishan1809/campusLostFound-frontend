@@ -106,7 +106,7 @@ function computeInitials(name) {
 }
 
 async function refreshReportCounts({ token, user }) {
-    const API_URL = "http://localhost:5000/api";
+    const API_URL = "https://campuslostfound-backend-hnq3.onrender.com";
 
     const userId = user?._id || user?.id;
     if (!userId) return;
