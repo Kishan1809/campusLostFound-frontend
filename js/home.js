@@ -1,6 +1,6 @@
 console.log("HOME JS LOADED");
-const BASE_URL = "http://localhost:5000/api";
-const UPLOADS_BASE_URL = "http://localhost:5000/uploads";
+const BASE_URL = "https://campuslostfound-backend-hnq3.onrender.com";
+const UPLOADS_BASE_URL = "https://campuslostfound-backend-hnq3.onrender.com";
 const PLACEHOLDER_IMAGE_URL = "images/no-image.png";
 
 let cachedReports = [];
