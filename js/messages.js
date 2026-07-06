@@ -1,7 +1,8 @@
 /* Messages screen: load conversations from backend and list them. */
 
 (function() {
-  const API = window.API || (window.BASE_URL ? window.BASE_URL.replace('/api','/api') : 'https://campuslostfound-backend-hnq3.onrender.com');
+  const API = window.API;
+  //const API = window.API || (window.BASE_URL ? window.BASE_URL.replace('/api','/api') : 'https://campuslostfound-backend-hnq3.onrender.com');
 
   const listContainer = document.querySelector('.messages-list') || document.querySelector('.messages-list-wrap');
 
