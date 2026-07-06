@@ -1,7 +1,9 @@
-
 document.addEventListener("DOMContentLoaded", () => {
 
-    const API_URL = "http://localhost:5000/api";
+    const API_URL =
+        window.location.hostname === "localhost"
+            ? "http://localhost:5000/api"
+            : "https://campuslostfound-backend-hnq3.onrender.com/api";
 
     const form = document.getElementById("loginForm");
 
@@ -20,18 +22,14 @@ document.addEventListener("DOMContentLoaded", () => {
         try {
 
             const response = await fetch(`${API_URL}/auth/login`, {
-
                 method: "POST",
-
                 headers: {
                     "Content-Type": "application/json"
                 },
-
                 body: JSON.stringify({
                     email,
                     password
                 })
-
             });
 
             const data = await response.json();
@@ -56,7 +54,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         } catch (error) {
 
-            console.error(error);
+            console.error("Login Error:", error);
 
             alert("Unable to connect to server.");
 
@@ -76,4 +74,3 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
 });
-
