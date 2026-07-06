@@ -1,7 +1,7 @@
 
 document.addEventListener("DOMContentLoaded", () => {
 
-    const API_URL = "http://localhost:5000/api";
+    const API_URL = "https://campuslostfound-backend-hnq3.onrender.com";
 
     const form = document.getElementById("registerForm");
 
