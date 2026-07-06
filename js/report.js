@@ -1,7 +1,7 @@
 
 document.addEventListener("DOMContentLoaded", () => {
 
-    const API_URL = "https://campuslostfound-backend-hnq3.onrender.com";
+    const API_URL = "https://campuslostfound-backend-hnq3.onrender.com/api";
 
     const form = document.getElementById("reportForm");
     const imageInput = document.getElementById("imageInput");
