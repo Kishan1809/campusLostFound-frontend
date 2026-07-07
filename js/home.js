@@ -204,7 +204,7 @@ function renderReportCard(item, reportsContainer) {
         return `${UPLOADS_BASE_URL}/${filename}`;
     };
 
-    const imageUrl = item?.image ? normalizeItemImage(item.image) : PLACEHOLDER_IMAGE_URL;
+    const imageUrl = item?.image || PLACEHOLDER_IMAGE_URL;
 
     // Normalize item data for downstream button logic
     // Required fields (frontend): itemId, ownerId, ownerName
